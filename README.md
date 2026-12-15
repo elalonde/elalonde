@@ -18,6 +18,6 @@ Systems developer. 16 years of experience in userland systems development.
 
 - 2026-12-15, sundog: [sundog 1.0.2](https://elalonde.dev/log/2026-12-15-sundog-1.0.2/)
 - 2026-12-14, sundog: [sundog 1.0.0](https://elalonde.dev/log/2026-12-14-sundog-1.0.0/)
-- 2026-11-24, puron: [Puron is now in the COSMIC Store!](https://elalonde.dev/log/2026-11-24-puron/)
+- 2026-12-09, jig: [jig 0.10.22](https://elalonde.dev/log/2026-12-09-jig-0.10.22/)
 
 All entries: [elalonde.dev/log](https://elalonde.dev/log/)
