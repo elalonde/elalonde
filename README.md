@@ -10,13 +10,14 @@ Systems developer. 16 years of experience in userland systems development.
 |---|---|---|---|
 | [libsig1](https://elalonde.dev/projects/libsig1/) | library | spec phase | Signal linked-device client library in C. MIT license. |
 | [puron](https://elalonde.dev/projects/puron/) | applet | in work | Sensor applet for the COSMIC panel. |
+| [sundog](https://elalonde.dev/projects/sundog/) | applet | in work | Weather applet for the COSMIC panel. |
 | [eos](https://elalonde.dev/projects/eos/) | kernel | in work | i386 Multiboot kernel in NASM assembly. |
 | [jig](https://elalonde.dev/projects/jig/) | tooling | in work | Build system for software that agents write. |
 
 ## Latest
 
+- 2026-12-15, sundog: [sundog 1.0.2](https://elalonde.dev/log/2026-12-15-sundog-1.0.2/)
+- 2026-12-14, sundog: [sundog 1.0.0](https://elalonde.dev/log/2026-12-14-sundog-1.0.0/)
 - 2026-11-24, puron: [Puron is now in the COSMIC Store!](https://elalonde.dev/log/2026-11-24-puron/)
-- 2026-11-23, puron: [puron 1.7.0](https://elalonde.dev/log/2026-11-23-puron-1.7.0/)
-- 2026-11-22, puron: [puron 1.6.1](https://elalonde.dev/log/2026-11-22-puron-1.6.1/)
 
 All entries: [elalonde.dev/log](https://elalonde.dev/log/)
