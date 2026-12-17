@@ -1,6 +1,6 @@
 # Eric Lalonde
 
-Systems developer. 16 years of experience in userland systems development.
+Systems developer. 19 years of experience in userland systems development.
 
 [elalonde.dev](https://elalonde.dev/) · [Résumé](https://elalonde.dev/resume/) · [Résumé (PDF)](https://elalonde.dev/resume.pdf)
 
