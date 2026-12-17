@@ -16,8 +16,8 @@ Systems developer. 19 years of experience in userland systems development.
 
 ## Latest
 
+- 2026-12-17, jig: [jig rollup - 0.10.23 through 0.10.24](https://elalonde.dev/log/2026-12-17-jig-0.10.24/)
 - 2026-12-15, sundog: [sundog 1.0.2](https://elalonde.dev/log/2026-12-15-sundog-1.0.2/)
 - 2026-12-14, sundog: [sundog 1.0.0](https://elalonde.dev/log/2026-12-14-sundog-1.0.0/)
-- 2026-12-09, jig: [jig rollup - 0.9.2 through 0.10.22](https://elalonde.dev/log/2026-12-09-jig-0.10.22/)
 
 All entries: [elalonde.dev/log](https://elalonde.dev/log/)
